@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: TWS-new1
+owner: tws-it
+package: .
+scaling:
+  mode: single_concurrency
